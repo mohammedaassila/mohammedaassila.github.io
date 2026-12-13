@@ -110,6 +110,7 @@ main h2::after{content:"";flex:1;height:1px;background:var(--line);}
 
 /* ---------- Publications choisies ---------- */
 h3.sub{margin:24px 0 12px;font-size:1.35rem;color:var(--gold);}
+h3.sub .note{font-family:"Source Sans 3",system-ui,sans-serif;font-size:.95rem;font-weight:400;color:var(--muted);}
 ol.pubs{margin:0;padding-left:1.5em;}
 ol.pubs li{padding:8px 0 8px 4px;border-top:1px dashed var(--line);}
 ol.pubs li:first-child{border-top:0;}
@@ -130,6 +131,7 @@ ol.pubs .doi:hover{border-color:var(--accent);text-decoration:none;}
 .books{list-style:none;margin:0;padding:0;}
 .books li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px dashed var(--line);}
 .books li:first-child{border-top:0;}
+.books .ed{color:var(--muted);font-size:.8em;margin-left:4px;}
 .books .y{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;}
 
 /* ---------- Olympiades ---------- */
@@ -145,12 +147,11 @@ ol.pubs .doi:hover{border-color:var(--accent);text-decoration:none;}
 
 /* ---------- Liens ---------- */
 .search{width:100%;max-width:360px;padding:10px 14px;margin-bottom:18px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;}
-.link-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.link-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
 .link-box h3{margin:0 0 10px;font-size:1.3rem;color:var(--gold);}
-.link-box ul{list-style:none;margin:0;padding:0;}
-.link-box li{border-top:1px dashed var(--line);}
-.link-box li:first-child{border-top:0;}
-.link-box li a{display:block;padding:5px 0;font-weight:600;}
+.link-box ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px;}
+.link-box li a{display:inline-block;padding:2px 10px;border:1px solid var(--line);border-radius:6px;font-weight:600;font-size:.95rem;}
+.link-box li a:hover{border-color:var(--accent);text-decoration:none;}
 .link-box li.hidden{display:none;}
 
 footer{margin-top:56px;padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem;}
@@ -183,6 +184,7 @@ footer .visits img{vertical-align:middle;max-height:22px;}
       <div class="badges">
         <a class="badge" href="https://www.researchgate.net/profile/Mohammed-Aassila">ResearchGate</a>
         <a class="badge" href="https://orcid.org/0009-0007-9526-8497">ORCID</a>
+        <a class="badge" href="https://scholar.google.com/citations?user=evizFmEAAAAJ">Google Scholar</a>
         <a class="badge" href="#books">Books</a>
         <a class="badge" href="#olympiads">Olympiads</a>
       </div>
@@ -223,7 +225,7 @@ footer .visits img{vertical-align:middle;max-height:22px;}
         <li><b>Postdoctoral fellow</b>, <a href="https://www.crmath.ca/en/">University of Montreal</a> (Canada).</li>
         <li><b><a href="https://www.humboldt-foundation.de/en/">Alexander von Humboldt Fellow</a></b>, <a href="https://math-cs.uni-koeln.de/">University of Köln</a> (Germany).</li>
         <li><b>Assistant Professor of Mathematics</b>, <a href="https://www.unifr.ch/math/en/">University of Fribourg</a> (Switzerland).</li>
-        <li><b><a href="https://fr.wikipedia.org/wiki/Agr%C3%A9gation_de_math%C3%A9matiques">Agrégation in mathematics.</a></b> Highly competitive French national examination for advanced mathematics teaching qualification. 
+        <li><b><a href="https://fr.wikipedia.org/wiki/Agr%C3%A9gation_de_math%C3%A9matiques">Agrégation in mathematics.</a></b> Highly competitive French national examination for advanced mathematics teaching qualification.
           Ranked 30th out of 1,559 candidates nationwide (top 2%).</li>
         <li><b>Master's degree in <a href="https://icube.unistra.fr/">Computer Science</a></b>, University of Strasbourg.</li>
       </ul>
@@ -249,28 +251,87 @@ footer .visits img{vertical-align:middle;max-height:22px;}
       Full list on my <a href="https://www.researchgate.net/profile/Mohammed-Aassila">ResearchGate profile</a>
       and <a href="https://orcid.org/0009-0007-9526-8497">ORCID</a>.</p>
 
-      <h3 class="sub">Selected publications</h3>
-      <!-- Remplacez chaque bloc <li> par une de vos publications.
-           Format : auteurs, titre, revue, volume (année), pages, lien DOI.
-           Pour un article sans DOI, supprimez simplement la ligne <a class="doi" ...>. -->
+      <h3 class="sub">Selected publications <span class="note">(in chronological order)</span></h3>
+      <!-- Ordre : du plus récent au plus ancien. Pour ajouter un DOI, insérez avant </li> :
+           <a class="doi" href="https://doi.org/...">DOI</a> -->
       <ol class="pubs">
-       <li>
-          <span class="au">M. Aassila, M.M. Cavalcanti, J.A. Soriano</span>,
-          <span class="ti">Asymptotic stability and energy decay rates for solutions of the wave equation with memory in a star-shaped domain</span>,
-          <span class="jo">SIAM J. Control Optim.</span> <b>38</b> (2000), 1581–1602.
-          <a class="doi" href="https://doi.org/10.1137/S0363012998344981">DOI</a>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Nonlinear integral decay inequalities: comparison principles and sharp self-absorption thresholds</span>,
+          <span class="jo">J. Inequal. Math. Anal.</span> <b>2(3)</b> (2026), 236–264.
+          <a class="doi" href="https://doi.org/10.63286/jima.102">DOI</a>
         </li>
         <li>
-          <span class="au">M. Aassila, M.M. Cavalcanti, V.N. Domingos Cavalcanti</span>,
-          <span class="ti">Existence and uniform decay of the wave equation with nonlinear boundary damping and boundary memory source term</span>,
-          <span class="jo">Calc. Var. Partial Differential Equations</span> <b>15</b> (2002), 155–180.
-          <a class="doi" href="http://dx.doi.org/10.1007/s005260100096 ">DOI</a>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Uniform decay rates for nonlinearly damped discretizations</span>,
+          <span class="jo">Ann. Math. Comput. Sci.</span> <b>37</b> (2026), 1–34.
+          <a class="doi" href="https://doi.org/10.56947/amcs.v37.1003">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Stability and asymptotic behavior of solutions of the heat equation</span>,
+          <span class="jo">IMA J. Appl. Math.</span> <b>69</b> (2004), 93–109.
+          <a class="doi" href="http://dx.doi.org/10.1093/imamat/69.1.93">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Invariant measures of homeomorphisms and applications to the stability of an hyperbolic PDE</span>,
+          <span class="jo">Bull. Braz. Math. Soc.</span> <b>35</b> (2004), 83–122.
+          <a class="doi" href="http://dx.doi.org/10.1007/s00574-004-0005-z">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
           <span class="ti">Global existence for a vector-valued nonlinear heat equation</span>,
           <span class="jo">Nonlinear Anal. Theory Methods Appl.</span> <b>53</b> (2003), 619–636.
-           <a class="doi" href="http://dx.doi.org/10.1016/s0362-546x(02)00145-1 ">DOI</a>
+          <a class="doi" href="http://dx.doi.org/10.1016/s0362-546x(02)00145-1">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Non existence de solutions globales de certaines équations d'ondes non linéaires</span>,
+          <span class="jo">C. R. Acad. Sci. Paris Sér. I Math.</span> <b>334</b> (2002), 961–966.
+          <a class="doi" href="https://doi.org/10.1016/S1631-073X(02)02355-5">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Stability of dynamic models of suspension bridges</span>,
+          <span class="jo">Math. Nachr.</span> <b>235</b> (2002), 5–15.
+          <a class="doi" href="https://doi.org/10.1002/1522-2616(200202)235:1%3C5::AID-MANA5%3E3.0.CO;2-J">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Stabilization of a nonlinear Timoshenko beam</span>,
+          <span class="jo">Z. Angew. Math. Phys.</span> <b>53</b> (2002), 747–768.
+          <a class="doi" href="http://dx.doi.org/10.1007/s00033-002-8181-4">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila, M.M. Cavalcanti, V.N. Domingos Cavalcanti</span>,
+          <span class="ti">Existence and uniform decay of the wave equation with nonlinear boundary damping and boundary memory source term</span>,
+          <span class="jo">Calc. Var. Partial Differential Equations</span> <b>15</b> (2002), 155–180.
+          <a class="doi" href="http://dx.doi.org/10.1007/s005260100096">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Global existence and global nonexistence of solutions to a wave equation with nonlinear damping and source terms</span>,
+          <span class="jo">Asymptotic Analysis</span> <b>30</b> (2002), 301–311.
+          <a class="doi" href="http://dx.doi.org/10.3233/asy-2002-507">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Stability of solutions to the Burgers equation</span>,
+          <span class="jo">Asymptotic Analysis</span> <b>30</b> (2002), 131–160.
+          <a class="doi" href="http://dx.doi.org/10.3233/asy-2002-498">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">On energy decay rate for linear damped systems</span>,
+          <span class="jo">Discrete Contin. Dyn. Syst.</span> <b>8</b> (2002), 851–864.
+          <a class="doi" href="http://dx.doi.org/10.3934/dcds.2002.8.851">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Calcul pseudo-différentiel et équations d'évolution non linéaires sur les variétés compactes</span>,
+          <span class="jo">C. R. Acad. Sci. Paris Sér. I Math.</span> <b>333</b> (2001), 617–622.
+          <a class="doi" href="https://doi.org/10.1016/S0764-4442(01)02106-1">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
@@ -280,99 +341,75 @@ footer .visits img{vertical-align:middle;max-height:22px;}
         </li>
         <li>
           <span class="au">M. Aassila</span>,
-          <span class="ti">Exact boundary controllability of the plate equation</span>,
-          <span class="jo">Differential Integral Equations</span> <b>13</b> (2000), 1413–1428.
-         <a class="doi" href="http://dx.doi.org/10.57262/die/1356061132">DOI</a> 
-        </li>
-        <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">Stability of dynamic models of suspension bridges</span>,
-          <span class="jo">Math. Nachr.</span> <b>235</b> (2002), 5–15.
-           <a class="doi" href="https://doi.org/10.1002/1522-2616(200202)235:1%3C5::AID-MANA5%3E3.0.CO;2-J">DOI</a> 
-        </li>
-        <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">Stabilization of a nonlinear Timoshenko beam</span>,
-          <span class="jo">Z. Angew. Math. Phys.</span> <b>53</b> (2002), 747–768.
-           <a class="doi" href="http://dx.doi.org/10.1007/s00033-002-8181-4">DOI</a> 
-        </li>
-        <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">On energy decay rate for linear damped systems</span>,
-          <span class="jo">Discrete Contin. Dyn. Syst.</span> <b>8</b> (2002), 851–864.
-          <a class="doi" href="http://dx.doi.org/10.3934/dcds.2002.8.851">DOI</a> 
+          <span class="ti">Strong asymptotic stability of a compactly coupled system of wave equations</span>,
+          <span class="jo">Appl. Math. Lett.</span> <b>14</b> (2001), 285–290.
+          <a class="doi" href="https://doi.org/10.1016/S0893-9659(00)00150-6">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila, A. Benaissa</span>,
           <span class="ti">Existence globale et comportement asymptotique des solutions des équations de Kirchhoff moyennement dégénérées avec un terme non-linéaire dissipatif</span>,
           <span class="jo">Funkcialaj Ekvacioj</span> <b>44</b> (2001), 309–333.
-          <a class="doi" href="http://fe.math.kobe-u.ac.jp/FE/FullPapers/vol44/fe44-2-7.pdf">Link</a> 
+          <a class="doi" href="http://fe.math.kobe-u.ac.jp/FE/FullPapers/vol44/fe44-2-7.pdf">Link</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila, M.M. Cavalcanti, J.A. Soriano</span>,
+          <span class="ti">Asymptotic stability and energy decay rates for solutions of the wave equation with memory in a star-shaped domain</span>,
+          <span class="jo">SIAM J. Control Optim.</span> <b>38</b> (2000), 1581–1602.
+          <a class="doi" href="https://doi.org/10.1137/S0363012998344981">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Exact boundary controllability of the plate equation</span>,
+          <span class="jo">Differential Integral Equations</span> <b>13</b> (2000), 1413–1428.
+          <a class="doi" href="http://dx.doi.org/10.57262/die/1356061132">DOI</a>
+        </li>
+        <li>
+          <span class="au">M. Aassila</span>,
+          <span class="ti">Exact boundary controllability of a coupled system</span>,
+          <span class="jo">Discrete Contin. Dyn. Syst.</span> <b>6</b> (2000), 665–672.
+          <a class="doi" href="http://dx.doi.org/10.3934/dcds.2000.6.665">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila, D. Kaya</span>,
           <span class="ti">On local solutions of a mildly degenerate hyperbolic equation</span>,
           <span class="jo">J. Math. Anal. Appl.</span> <b>238</b> (1999), 418–428.
-          <a class="doi" href="http://dx.doi.org/10.1006/jmaa.1999.6517">DOI</a> 
-        </li>
-        <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">A new approach of strong stabilization of distributed systems</span>,
-          <span class="jo">Differential Integral Equations</span> <b>11</b> (1998), 1185–1194.
-          <a class="doi" href="http://dx.doi.org/10.57262/die/1367341077">DOI</a>
-        </li>
-         <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">On a quasilinear wave equation with strong damping</span>,
-          <span class="jo">Funkcialaj Ekvacioj</span> <b>41</b> (1998), 67–78.
-          <a class="doi" href="http://fe.math.kobe-u.ac.jp/FE/FullPapers/vol41/fe41-1-4.pdf ">Link</a> 
-        </li>
-         <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">Global existence and energy decay for a damped quasilinear wave equation</span>,
-          <span class="jo">Mathematical Methods in the Applied Sciences</span> <b>21</b> (1998), 1185–1194.
-          <a class="doi" href="https://doi.org/10.1002/(SICI)1099-1476(19980910)21:13%3C1185::AID-MMA989%3E3.0.CO;2-Q">DOI</a> 
-        </li>
-         <li>
-          <span class="au">M. Aassila</span>,
-          <span class="ti">Decay estimates for the wave equation with a nonlinear non monotone weak damping</span>,
-          <span class="jo">Applicable Analysis</span> <b>69</b> (1998), 223–231.
-          <a class="doi" href="http://dx.doi.org/10.1080/00036819808840658 ">DOI</a> 
+          <a class="doi" href="http://dx.doi.org/10.1006/jmaa.1999.6517">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
           <span class="ti">Asymptotic behavior and stability assessment of marine risers</span>,
-          <span class="jo">Mathematical Methods in the Applied Sciences</span> <b>22</b> (1999), 1585–1598.
-          <a class="doi" href="https://doi.org/10.1002/(SICI)1099-1476(199912)22:18%3C1585::AID-MMA91%3E3.0.CO;2-4">DOI</a> 
+          <span class="jo">Math. Methods Appl. Sci.</span> <b>22</b> (1999), 1585–1598.
+          <a class="doi" href="https://doi.org/10.1002/(SICI)1099-1476(199912)22:18%3C1585::AID-MMA91%3E3.0.CO;2-4">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
-          <span class="ti">Global existence and global nonexistence of solutions to a wave equation with nonlinear damping and source terms</span>,
-          <span class="jo">Asymptotic Analysis</span> <b>30</b> (2002), 301–311.
-          <a class="doi" href="http://dx.doi.org/10.3233/asy-2002-507">DOI</a> 
+          <span class="ti">A note on the boundary stabilization of a compactly coupled system of wave equations</span>,
+          <span class="jo">Appl. Math. Lett.</span> <b>12</b> (1999), 19–24.
+          <a class="doi" href="https://doi.org/10.1016/S0893-9659(98)00165-7">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
-          <span class="ti">Exact boundary controllability of a coupled system</span>,
-          <span class="jo">Discrete and Continuous Dynamical Systems</span> <b>6</b> (2000), 665–672.
-          <a class="doi" href="http://dx.doi.org/10.3934/dcds.2000.6.665">DOI</a> 
+          <span class="ti">Global existence and energy decay for a damped quasilinear wave equation</span>,
+          <span class="jo">Math. Methods Appl. Sci.</span> <b>21</b> (1998), 1185–1194.
+          <a class="doi" href="https://doi.org/10.1002/(SICI)1099-1476(19980910)21:13%3C1185::AID-MMA989%3E3.0.CO;2-Q">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
-          <span class="ti">Stability of solutions to the Burgers equation</span>,
-          <span class="jo">Asymptotic Analysis</span> <b>30</b> (2002), 131–160.
-          <a class="doi" href="http://dx.doi.org/10.3233/asy-2002-498">DOI</a> 
+          <span class="ti">A new approach of strong stabilization of distributed systems</span>,
+          <span class="jo">Differential Integral Equations</span> <b>11</b> (1998), 369–376.
+          <a class="doi" href="http://dx.doi.org/10.57262/die/1367341077">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
-          <span class="ti">Stability and asymptotic behavior of solutions of the heat equation</span>,
-          <span class="jo">IMA Journal of Applied Mathematics</span> <b>69</b> (2004), 93–109.
-          <a class="doi" href="http://dx.doi.org/10.1093/imamat/69.1.93">DOI</a> 
+          <span class="ti">Decay estimates for the wave equation with a nonlinear non monotone weak damping</span>,
+          <span class="jo">Applicable Analysis</span> <b>69</b> (1998), 223–231.
+          <a class="doi" href="http://dx.doi.org/10.1080/00036819808840658">DOI</a>
         </li>
         <li>
           <span class="au">M. Aassila</span>,
-          <span class="ti">Invariant measures of homeomorphisms and applications to the stability of an hyperbolic PDE</span>,
-          <span class="jo">Bull. of the Brazilian Math. Soc.</span> <b>35</b> (2004), 83–122.
-          <a class="doi" href="http://dx.doi.org/10.1007/s00574-004-0005-z">DOI</a> 
+          <span class="ti">On a quasilinear wave equation with strong damping</span>,
+          <span class="jo">Funkcialaj Ekvacioj</span> <b>41</b> (1998), 67–78.
+          <a class="doi" href="http://fe.math.kobe-u.ac.jp/FE/FullPapers/vol41/fe41-1-4.pdf">Link</a>
         </li>
       </ol>
     </div>
@@ -384,13 +421,15 @@ footer .visits img{vertical-align:middle;max-height:22px;}
 
       <div class="card">
         <h3>Olympiads &amp; challenges</h3>
-        <p class="pub"><a href="https://www.editions-ellipses.fr/fr/recherche?controller=search&amp;s=aassila&amp;order=product.available_date.asc">Ellipses</a>, Paris</p>
+        <p class="pub"><a href="https://www.editions-ellipses.fr/fr/recherche?controller=search&amp;s=aassila&amp;order=product.available_date.asc">Ellipses</a>, Paris · <a href="https://www.amazon.fr/s?k=Mohammed+Aassila">Amazon</a></p>
         <ul class="books">
           <li><span>300 Défis Mathématiques</span><span class="y">2001</span></li>
           <li><span>Olympiades Internationales de Mathématiques 1998–2002</span><span class="y">2003</span></li>
           <li><span><a href="https://www.editions-ellipses.fr/fr/recherche?controller=search&amp;s=1000+challenges">1000 challenges mathématiques</a>, Analyse</span><span class="y">2016</span></li>
           <li><span>1000 challenges mathématiques, Algèbre</span><span class="y">2016</span></li>
           <li><span>1000 challenges mathématiques, Géométrie</span><span class="y">2018</span></li>
+          <li><span>250 nouveaux défis mathématiques <small class="ed">Amazon</small></span><span class="y">2026</span></li>
+          <li><span>Olympiades Internationales de Mathématiques 2003–2026 <small class="ed">Amazon</small></span><span class="y">2026</span></li>
         </ul>
         <h3 style="margin-top:22px">In English</h3>
         <ul class="books">
@@ -413,6 +452,20 @@ footer .visits img{vertical-align:middle;max-height:22px;}
       </div>
 
       <div class="card">
+        <h3>Mastering Mathematical Olympiads</h3>
+        <p class="pub"><a href="https://www.amazon.com/s?k=Mastering+Mathematical+Olympiads+Aassila">Amazon</a> · 7 volumes · 2026</p>
+        <ul class="books">
+          <li><span>Algebra</span><span class="y">2026</span></li>
+          <li><span>Analysis</span><span class="y">2026</span></li>
+          <li><span>Combinatorics I</span><span class="y">2026</span></li>
+          <li><span>Combinatorics II</span><span class="y">2026</span></li>
+          <li><span>Number Theory</span><span class="y">2026</span></li>
+          <li><span>Geometry I</span><span class="y">2026</span></li>
+          <li><span>Geometry II</span><span class="y">2026</span></li>
+        </ul>
+      </div>
+
+      <div class="card">
         <h3>Classes préparatoires</h3>
         <p class="pub"><a href="https://www.editions-ellipses.fr/fr/recherche?controller=search&amp;s=aassila&amp;order=product.available_date.asc">Ellipses</a>, Paris</p>
         <ul class="books">
@@ -423,10 +476,7 @@ footer .visits img{vertical-align:middle;max-height:22px;}
           <li><span>350 exercices corrigés d'Analyse Prépas Sup, 2nd ed.</span><span class="y">2023</span></li>
           <li><span>400 exercices corrigés d'algèbre, 2nd ed.</span><span class="y">2024</span></li>
         </ul>
-      </div>
-
-      <div class="card">
-        <h3>Je réussis ma prépa</h3>
+        <h3 style="margin-top:22px">Je réussis ma prépa</h3>
         <p class="pub"><a href="https://www.amazon.fr/dp/B0CMBJRL51">Amazon</a> · 4 volumes</p>
         <ul class="books">
           <li><span>Algèbre 1</span><span class="y">2023</span></li>
@@ -540,10 +590,7 @@ footer .visits img{vertical-align:middle;max-height:22px;}
           <li><a href="https://www.gutenberg-asso.fr/">GUTenberg</a></li>
           <li><a href="https://www.wolframalpha.com/examples/mathematics">WolframAlpha</a></li>
         </ul>
-      </div>
-
-      <div class="link-box card">
-        <h3>Mathematics</h3>
+        <h3 style="margin-top:18px">Mathematics</h3>
         <ul>
           <li><a href="https://mathshistory.st-andrews.ac.uk/">History of Mathematics</a></li>
           <li><a href="https://www.numbertheory.org/math_depts.html">Math. Departments &amp; Societies</a></li>
@@ -563,7 +610,7 @@ footer .visits img{vertical-align:middle;max-height:22px;}
   <div class="wrap">
     <span>© 2026 Mohammed Aassila</span>
     <span class="visits">Visitors: <span id="sfcstnxmu6jsz7jja79tn1d9csa8bpjg4je"></span></span>
-    <span>Last modified: <time datetime="2026-12-11">December 11, 2026</time></span>
+    <span>Last modified: <time datetime="2026-12-13">December 13, 2026</time></span>
   </div>
   <!-- Compteur de visites (votre compte optistats habituel) -->
   <script src="https://counter11.optistats.ovh/private/counter.js?c=stnxmu6jsz7jja79tn1d9csa8bpjg4je&amp;down=async" async></script>
@@ -583,7 +630,4 @@ footer .visits img{vertical-align:middle;max-height:22px;}
       box.style.display = visible ? '' : 'none';
     });
   });
-</script>
-
-</body>
-</html>
+</script> 
